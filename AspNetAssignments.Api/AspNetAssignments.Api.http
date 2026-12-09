@@ -1,0 +1,14 @@
+@AspNetAssignments.Api_HostAddress = http://localhost:5262
+
+GET {{AspNetAssignments.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{AspNetAssignments.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+
+
